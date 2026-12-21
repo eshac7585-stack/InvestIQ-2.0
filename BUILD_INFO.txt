@@ -1,0 +1,6 @@
+W O C INTERNSHIP PROJECT — INVESTIQ 2.0
+Build: Modular 2.0 package
+
+This is the rebuilt modular project package, not the legacy InvestIQ_Unified_final folder.
+Start from this folder's app.py and requirements.txt.
+See FEATURE_MATRIX.md for all 39 roadmap capabilities and implementation status.

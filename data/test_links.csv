@@ -1,0 +1,7 @@
+url,expected_demo_result,reason
+https://www.rbi.org.in/,LOW RISK,Verified RBI domain
+https://www.sebi.gov.in/,LOW RISK,Verified SEBI domain
+https://www.nseindia.com/,LOW RISK,Verified NSE domain
+https://fake-rbi-example.com/rbi-login,HIGH RISK,Demo fake domain; do not visit
+http://rbi-login-example.com/verify,HIGH RISK,Demo suspicious HTTP URL; do not visit
+https://example.com/bank-kyc-verify,SUSPICIOUS,Demo URL for testing; do not visit
